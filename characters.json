@@ -1,0 +1,38 @@
+{
+  "accounts": [
+    {
+      "position": 1,
+      "account_name": "main_account",
+      "characters": [
+        "EVE - Combat main",
+        "EVE - alt 1",
+        "EVE - alt 2"
+      ]
+    },
+    {
+      "position": 2,
+      "account_name": "alt_account_1",
+      "characters": [
+        "EVE - Support pilot",
+        "EVE - Alt 3"
+      ]
+    },
+    {
+      "position": 3,
+      "account_name": "alt_account_2",
+      "characters": [
+        "EVE - Dread toon",
+        "EVE - Alt 4"
+      ]
+    },
+    {
+      "position": 4,
+      u"account_name": "alt_account_3",
+      "characters": [
+        "EVE - Titan Toon",
+        "EVE - Alt 5"
+      ]
+    }
+  ]
+}
+
